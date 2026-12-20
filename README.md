@@ -11,7 +11,7 @@ Agrosoft: Sistema de gestión de cultivos para el Tecnoparque Yamboró. Proyecto
 - NestJS
 - TypeORM
 - PostgreSQL
-- Docker
+- Docker Destopk
 - TypeScript
 
 ## Ejecución
